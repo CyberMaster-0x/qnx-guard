@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-guard"
+version = "1.0.0"
+description = "Static security and safety checker for QNX 8.0 C/C++ projects (host tool for QNX SDP 8.0 development)"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Joseph Olaniyi Oluwasegun" }]
+
+[project.scripts]
+qnx-guard = "qnx_guard.cli:main"
+
+[tool.setuptools]
+packages = ["qnx_guard"]
